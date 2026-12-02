@@ -38,6 +38,8 @@ The dataset contains Amazon India order information, including:
 ## Project Objective
 The objective is to identify sales trends, understand product and category performance, monitor order status, and analyze geographic sales performance.
 
+## Dashboard Preview
+
 ## Project Files
 - `data/` – Original dataset
 - `dashboard/` – Completed Excel dashboard
