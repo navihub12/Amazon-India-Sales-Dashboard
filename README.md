@@ -41,6 +41,12 @@ The objective is to identify sales trends, understand product and category perfo
 ## Dashboard Preview
 ![Amazon India Sales Dashboard](Amazon_Dashboard.png)
 
+## Key Business Findings
+
+1. The business generated total sales of ₹15.58 crore.
+2. Total profit was approximately ₹3.32 crore.
+3. The overall profit margin was approximately 21.29%.
+
 ## Project Files
 - `Amazon Sales Data India.xlsx` – Original dataset
 - `Amazon Sales Data India proj vn.xlsx` – Working project dataset
