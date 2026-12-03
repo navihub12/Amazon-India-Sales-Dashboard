@@ -39,11 +39,13 @@ The dataset contains Amazon India order information, including:
 The objective is to identify sales trends, understand product and category performance, monitor order status, and analyze geographic sales performance.
 
 ## Dashboard Preview
+![Amazon India Sales Dashboard](Amazon_Dashboard.png)
 
 ## Project Files
-- `data/` – Original dataset
-- `dashboard/` – Completed Excel dashboard
-- `screenshots/` – Dashboard preview
+- `Amazon Sales Data India.xlsx` – Original dataset
+- `Amazon Sales Data India proj vn.xlsx` – Working project dataset
+- `Amazon_Dashboard.png` – Dashboard screenshot
+- `README.md` – Project documentation
 
 ## Conclusion
 This project demonstrates the use of Excel for data analysis, business reporting, data visualization, and extracting meaningful insights from sales data.
